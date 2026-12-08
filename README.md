@@ -1,2 +1,2 @@
 # LUXURY-CARSHOWROOM
-A good quality ofour cars
+A good quality of our cars
